@@ -1,0 +1,9 @@
+.markdown {
+    margin-left: 20px;
+    margin-right: 20px;
+    color: rgb(102, 99, 96);
+}
+
+.markdown>p {
+    font-size: medium;
+}

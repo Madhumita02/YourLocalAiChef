@@ -1,0 +1,55 @@
+.section-main {
+    display: flex;
+    flex-direction: column;
+}
+
+.div-ingredients {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.getrecipe {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.recipebox {
+    display: flex;
+    background-color: rgb(231, 231, 231);
+    width: 550px;
+    gap: 40px;
+    padding: 20px;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.innerdiv {
+    display: flex;
+    flex-direction: column; 
+    gap: 7px;
+}
+
+.innerdiv h4,
+.innerdiv p {
+    margin: 0;
+}
+
+.recipebox > button {
+    height: 40px;
+    background-color: rgb(132, 119, 218);
+    border-radius: 6px;
+    border: 1px solid rgb(110, 110, 110);
+}
+
+.recipebox > button:hover {
+    background-color: black;
+    color: white;
+}
+
+p {
+    font-size: small;
+}
